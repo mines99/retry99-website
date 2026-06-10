@@ -61,6 +61,10 @@
 | [design.md](https://github.com/google-labs-code/design.md) | Design token format + Tailwind export |
 | [border-beam](https://github.com/Jakubantalik/border-beam) | Animated glow border for hero/feature cards |
 | [og-image-skill](https://github.com/stevysmith/og-image-skill) | Auto-generate branded OG images per page |
+| [brand-docs](https://github.com/ferdinandobons/brand-docs) | Extract colors/layouts into reusable brand kit applied across all generated docs |
+| [oh-my-design](https://github.com/kwakseongjae/oh-my-design) | 67 real company design.md files — use n8n/Linear/Vercel as reference for retry99 brand |
+| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Curated markdown design systems from Stripe, Vercel, Linear — AI-ready format |
+| [cc-design](https://github.com/ZeroZ-lab/cc-design) | Claude Code skill enforcing brand context during component coding |
 
 ---
 
